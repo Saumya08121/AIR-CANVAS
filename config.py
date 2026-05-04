@@ -1,0 +1,14 @@
+#colours and sizes for the drawing application
+
+PASTEL_BG = (235, 245, 255)
+TEXT_COLOR = (70, 70, 90)
+ACCENT = (255, 200, 220)
+SHADOW = (200, 200, 220)
+
+CANVAS_W, CANVAS_H = 640, 480
+
+MAX_BRUSH = 30
+DEFAULT_BRUSH = 5
+ERASER_RADIUS = 25
+
+TOUCH_DIST = 25
